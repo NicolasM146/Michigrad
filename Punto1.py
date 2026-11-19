@@ -29,4 +29,5 @@ def red(x0, x1):
     return h0 * v0 + h1 * v1 + b_salida
 
 
-print(red(0.0, 1.0).data)
+if __name__ == "__main__":
+    print(red(0.0, 1.0).data)
